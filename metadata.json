@@ -1,0 +1,7 @@
+{
+  "name": "Plan van aanpak voices",
+  "description": "Een interactieve tool voor leerlingen om stap-voor-stap een plan van aanpak te maken voor hun posterontwerp, inclusief AI-moodboard generatie.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
